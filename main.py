@@ -6,5 +6,8 @@ extract = Extract()
 load = Load()
 
 brazil = extract.extract_data("Brazil")
-load.load_data_sqlite(brazil, "tabela_brazil")
+#load.load_data_sqlite(brazil, "tabela_brazil")
+
+load.load_data_atlas(brazil,db_name="Universidades",
+                     collection_name="Brazil")
 
